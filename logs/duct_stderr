@@ -1,0 +1,43 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-21 15:55:39,539 [    INFO] Validating 5 files
+2026-12-21 15:55:47,929 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 15:55:48,389 [    INFO] [1/5] sub-1/sub-1.nwb: 4 issues
+2026-12-21 15:55:54,758 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 15:55:54,880 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 15:55:54,986 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 15:55:56,353 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-21 15:56:02,366 [    INFO] [2/5] sub-1001658946/sub-1001658946_obj-wnwvr6_icephys.nwb: 15 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-21 15:56:02,752 [    INFO] [3/5] sub-1001658946/sub-1001658946_obj-831bdx_icephys.nwb: 15 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-21 15:56:02,897 [    INFO] [4/5] sub-1001658946/sub-1001658946_obj-17kkp88_icephys.nwb: 15 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-21 15:56:04,492 [    INFO] [5/5] sub-1001658946/sub-1001658946_obj-n1u30_icephys.nwb: 15 issues
+2026-12-21 15:56:05,238 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 69
+By severity:
+  ERROR: 3
+  WARNING: 61
+  INFO: 5
+By validator:
+  nwbinspector: 64
+  dandi: 5
+By standard:
+  N/A: 64
+  DANDI-LAYOUT: 5
+2026-12-21 15:56:05,238 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.21-15.55.36Z-4016.log
+2026-12-21 15:56:06,021 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.21-15.56.06Z-6379.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
